@@ -22,5 +22,5 @@ markdown_extensions:
       alternate_style: true
 
 nav:
-  - Home: index.md
+  - Overview: index.md
   - Tables: tables.md
