@@ -14,7 +14,7 @@
   
   plugins:
     - search
-    - mkdocs-doubleslash-theme
+    - doubleslash-theme
   ```
 
 That's it! The plugin will automatically:
@@ -55,6 +55,8 @@ free of an underline until hovered.
 2. Second item
 
 ### Tables
+
+See [Table variants](tables.md) for examples and Markdown snippets.
 
 | Token | Value | Used for |
 | --- | --- | --- |

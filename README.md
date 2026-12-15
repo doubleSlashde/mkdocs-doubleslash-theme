@@ -14,7 +14,7 @@ A MkDocs plugin that applies [doubleSlash style](https://doubleslash.style/) to 
   
   plugins:
     - search
-    - mkdocs-doubleslash-theme
+    - doubleslash-theme
   ```
 3. Thats it! The doubleSlash theme is now applied to your documentation.
 
