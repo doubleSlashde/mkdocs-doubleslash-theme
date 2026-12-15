@@ -35,7 +35,7 @@ Plain Markdown tables have a rounded outline around the body. An explicit
 
 Vertical lines separate the data columns for side-by-side comparisons.
 
-<div class="ds-table-divider" markdown="1">
+<div class="ds-table-divider" markdown>
 
 | Region | Orders | Returned |
 | --- | ---: | ---: |
@@ -45,7 +45,7 @@ Vertical lines separate the data columns for side-by-side comparisons.
 </div>
 
 ```markdown
-<div class="ds-table-divider" markdown="1">
+<div class="ds-table-divider" markdown>
 
 | Region | Orders | Returned |
 | --- | ---: | ---: |
@@ -59,7 +59,7 @@ Vertical lines separate the data columns for side-by-side comparisons.
 
 A line separates the header from the rows. The body has no outer frame.
 
-<div class="ds-table-quiet" markdown="1">
+<div class="ds-table-quiet" markdown>
 
 | Region | Orders | Returned |
 | --- | ---: | ---: |
@@ -69,7 +69,7 @@ A line separates the header from the rows. The body has no outer frame.
 </div>
 
 ```markdown
-<div class="ds-table-quiet" markdown="1">
+<div class="ds-table-quiet" markdown>
 
 | Region | Orders | Returned |
 | --- | ---: | ---: |
@@ -90,7 +90,7 @@ A line separates the header from the rows. The body has no outer frame.
 
 ### Definitions
 
-<div class="ds-table-quiet ds-table-key-value ds-table-full-width" markdown="1">
+<div class="ds-table-quiet ds-table-key-value ds-table-full-width" markdown>
 
 | Term | Meaning |
 | --- | --- |
@@ -101,7 +101,7 @@ A line separates the header from the rows. The body has no outer frame.
 
 ### Comparing plans
 
-<div class="ds-table-divider ds-table-compact ds-table-fixed" markdown="1">
+<div class="ds-table-divider ds-table-compact ds-table-fixed" markdown>
 
 | Plan | Users | Storage |
 | --- | ---: | ---: |
