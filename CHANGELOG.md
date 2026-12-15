@@ -1,3 +1,38 @@
+## v1.5.0 (2026-12-15)
+
+### Features
+
+- add divider and quiet table styles with composable layout options
+
+### Bug Fixes
+
+- drop top padding from compact table headers
+
+### Build
+
+- **deps-dev**: bump commitizen from 4.19.3 to 4.20.1
+- **deps-dev**: bump ruff from 0.17.5 to 0.17.6
+- **deps-dev**: bump ruff from 0.17.4 to 0.17.5
+- **deps-dev**: bump ruff from 0.17.3 to 0.17.4
+- **deps-dev**: bump ruff from 0.17.2 to 0.17.3
+- **deps-dev**: bump commitizen from 4.19.2 to 4.19.3
+- **deps-dev**: bump ruff from 0.17.1 to 0.17.2
+- **deps**: bump certifi
+- **deps-dev**: bump ruff from 0.17.0 to 0.17.1
+- **deps-dev**: bump ruff from 0.16.10 to 0.17.0
+- **deps-dev**: bump commitizen from 4.19.1 to 4.19.2
+- **deps-dev**: bump ruff from 0.16.9 to 0.16.10
+- **deps-dev**: bump commitizen from 4.19.0 to 4.19.1
+- **deps**: bump the uv group across 1 directory with 2 updates
+- **deps-dev**: bump ruff from 0.16.8 to 0.16.9
+- **deps-dev**: bump commitizen from 4.18.1 to 4.19.0
+- **deps-dev**: bump ruff from 0.16.7 to 0.16.8
+- **deps-dev**: bump commitizen from 4.17.0 to 4.18.1
+- **deps-dev**: bump ruff from 0.16.6 to 0.16.7
+- **deps-dev**: bump ruff from 0.16.5 to 0.16.6
+- **deps-dev**: bump ruff from 0.16.4 to 0.16.5
+- **deps-dev**: bump ruff from 0.16.3 to 0.16.4
+
 ## v1.4.0 (2026-08-20)
 
 ### Features
