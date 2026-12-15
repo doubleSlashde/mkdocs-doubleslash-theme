@@ -428,6 +428,49 @@ html {
         background-color: var(--ds-color-dark-hover);
     }
 
+    /* Keep classes on the Markdown wrapper so Material still styles the table.
+       ds-table-default uses the unmodified rules above. */
+    .md-typeset .ds-table-divider table:not([class]) td:not(:last-child) {
+        border-right: 1px solid var(--ds-color-border);
+    }
+
+    .md-typeset .ds-table-quiet table:not([class]) tbody::before,
+    .md-typeset .ds-table-quiet table:not([class]) tbody::after {
+        content: none;
+    }
+
+    .md-typeset .ds-table-quiet table:not([class]) thead {
+        border-bottom: 1px solid var(--ds-color-border);
+    }
+
+    .md-typeset .ds-table-compact table:not([class]) tbody tr {
+        height: auto;
+    }
+
+    .md-typeset .ds-table-compact table:not([class]) :is(th, td) {
+        padding: 6px 10px;
+    }
+
+    .md-typeset .ds-table-key-value table:not([class]) tbody td:first-child {
+        font-family: "Inter SemiBold", Arial, Helvetica, sans-serif;
+        font-weight: 600;
+    }
+
+    /* Material inserts an inline-block container around each scrollable table. */
+    .md-typeset :is(.ds-table-full-width, .ds-table-fixed) .md-typeset__table,
+    .md-typeset :is(.ds-table-full-width, .ds-table-fixed) table:not([class]) {
+        width: 100%;
+    }
+
+    .md-typeset :is(.ds-table-full-width, .ds-table-fixed) table:not([class]) {
+        display: table;
+    }
+
+    .md-typeset .ds-table-fixed table:not([class]) {
+        table-layout: fixed;
+        overflow-wrap: anywhere;
+    }
+
     .md-typeset .tabbed-set {
         border: 1px solid var(--ds-color-border);
         border-radius: var(--ds-rounded-md);

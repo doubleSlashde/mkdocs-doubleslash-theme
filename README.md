@@ -14,13 +14,21 @@ A MkDocs plugin that applies [doubleSlash style](https://doubleslash.style/) to 
   
   plugins:
     - search
-    - mkdocs-doubleslash-theme
+    - doubleslash-theme
   ```
 3. Thats it! The doubleSlash theme is now applied to your documentation.
 
 ## Documentation
 
 For detailed instructions and a demo, please read the **[documentation](https://doubleslashde.github.io/mkdocs-doubleslash-theme/)**.
+
+## Tables
+
+Plain Markdown tables use the doubleSlash default style. Enable `md_in_html`
+under `markdown_extensions` in `mkdocs.yml` to select a style per table.
+Wrap the Markdown table in `<div class="ds-table-quiet" markdown="1">` and
+`</div>`, leaving a blank line on each side of the table.
+See [Table variants](docs/tables.md) for examples and layout options.
 
 ## Development
 
