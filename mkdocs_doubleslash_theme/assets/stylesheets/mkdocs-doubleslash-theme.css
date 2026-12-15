@@ -447,7 +447,11 @@ html {
         height: auto;
     }
 
-    .md-typeset .ds-table-compact table:not([class]) :is(th, td) {
+    .md-typeset .ds-table-compact table:not([class]) th {
+        padding: 0 10px 6px;
+    }
+
+    .md-typeset .ds-table-compact table:not([class]) td {
         padding: 6px 10px;
     }
 
